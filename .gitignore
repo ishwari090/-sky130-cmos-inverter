@@ -1,0 +1,11 @@
+*.log
+*.tmp
+*.bak
+*.swp
+*.history
+*.raw
+*.ext
+*.sim
+*.nodes
+*.plot
+__pycache__/
