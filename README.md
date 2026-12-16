@@ -87,5 +87,4 @@ sky130-cmos-inverter/
 A fully designed and verified CMOS inverter demonstrating the open-source VLSI design flow using SKY130A technology.
 
 ## 9. Author
-
-Electronics and Communication Engineering (ECE)
+Raur Ishwari Santosh
