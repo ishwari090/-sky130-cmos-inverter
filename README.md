@@ -75,12 +75,12 @@ sky130-cmos-inverter/
 
 | Design Stage | Status |
 |---|---|
-| Environment setup | In progress |
-| Schematic design | Pending |
-| Circuit simulation | Pending |
-| Physical layout | Pending |
-| DRC verification | Pending |
-| LVS verification | Pending |
+| Environment setup | DN |
+| Schematic design | DN |
+| Circuit simulation | DN |
+| Physical layout | DN |
+| DRC verification | DN |
+| LVS verification | DN |
 
 ## 8. Expected Outcome
 
