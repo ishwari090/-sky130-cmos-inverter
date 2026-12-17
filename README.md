@@ -1,90 +1,30 @@
-# SKY130 CMOS Inverter Design and Physical Layout
+# SKY130 CMOS Inverter — Backend Validation Project
 
-## 1. Project Overview
+A compact, single-folder project for documenting a CMOS inverter using the SkyWater SKY130 process.
 
-This project focuses on designing and validating a CMOS inverter using the SKY130A Process Design Kit (PDK).
+## Design
+- PMOS source/body: VDD
+- NMOS source/body: GND
+- Both gates: VIN
+- Common drain node: VOUT
 
-The implementation uses open-source Electronic Design Automation (EDA) tools to demonstrate the basic VLSI design flow, from schematic creation to physical layout and verification.
+## Files
+- `cmos_inverter_reference.svg` — editable vector reference schematic.
+- `cmos_inverter_tb.spice` — Ngspice testbench template using the installed SKY130 model library.
+- `layout_generate_inverter.tcl` — Magic layout-generation starting point; inspect and adapt before use.
+- `netgen_setup.tcl`, `run_lvs_example.sh` — Netgen setup and example invocation.
+- `DRC_REPORT_TEMPLATE.md`, `LVS_REPORT_TEMPLATE.md` — templates for recording actual checks.
+- `design_notes.md` — topology and implementation notes.
 
-## 2. Objectives
+## Important verification status
+This package contains design files, templates, and scripts—not proof of completed tool runs. No simulation, DRC, or LVS result is claimed. Run the tools locally and replace the report templates with actual logs and screenshots.
 
-- Understand CMOS inverter operation.
-- Design a transistor-level CMOS inverter.
-- Perform circuit simulation.
-- Create a physical layout.
-- Perform Design Rule Check (DRC).
-- Perform Layout Versus Schematic (LVS) verification.
+## Suggested workflow
+1. Open the SVG schematic or recreate it in Xschem.
+2. Confirm the PDK model path in `cmos_inverter_tb.spice`.
+3. Run Ngspice and inspect the transient response.
+4. Create/import the layout in Magic and run DRC with the correct SKY130 technology setup.
+5. Extract the layout and compare it against the schematic using a correctly configured Netgen setup.
+6. Save real logs and screenshots in this folder.
 
-## 3. Tools and Technologies
-
-| Tool | Purpose |
-|---|---|
-| Xschem | Schematic design |
-| NGspice | Circuit simulation |
-| Magic VLSI | Physical layout and DRC |
-| Netgen | LVS verification |
-| SKY130A PDK | CMOS technology library |
-| Ubuntu / WSL | Linux development environment |
-| Git and GitHub | Version control and project hosting |
-
-## 4. CMOS Inverter Architecture
-
-The CMOS inverter consists of:
-- PMOS transistor
-- NMOS transistor
-- Input signal (VIN)
-- Output signal (VOUT)
-- Supply voltage (VDD)
-- Ground (GND)
-
-The output logic is the complement of the input logic.
-
-## 5. Design Methodology
-
-### Stage 1: Schematic Design
-Create the CMOS inverter schematic using Xschem.
-
-### Stage 2: Circuit Simulation
-Use NGspice to perform transient simulation and observe input and output waveforms.
-
-### Stage 3: Physical Layout
-Create the CMOS inverter layout using Magic and SKY130A technology layers.
-
-### Stage 4: Design Rule Check
-Verify the physical layout against the technology design rules.
-
-### Stage 5: LVS Verification
-Compare the extracted layout netlist with the schematic netlist using Netgen.
-
-## 6. Repository Structure
-
-```text
-sky130-cmos-inverter/
-├── schematic/
-├── simulation/
-├── layout/
-├── verification/
-├── results/
-├── screenshots/
-├── docs/
-├── README.md
-└── .gitignore
-```
-
-## 7. Project Status
-
-| Design Stage | Status |
-|---|---|
-| Environment setup | DN |
-| Schematic design | DN |
-| Circuit simulation | DN |
-| Physical layout | DN |
-| DRC verification | DN |
-| LVS verification | DN |
-
-## 8. Expected Outcome
-
-A fully designed and verified CMOS inverter demonstrating the open-source VLSI design flow using SKY130A technology.
-
-## 9. Author
-Raur Ishwari Santosh
+All files are intentionally kept directly in this one project folder; there are no nested directories.

@@ -1,11 +1,6 @@
-*.log
-*.tmp
-*.bak
-*.swp
-*.history
 *.raw
-*.ext
-*.sim
-*.nodes
-*.plot
-__pycache__/
+*.log
+*.out
+*.ps
+*.bak
+*.tmp

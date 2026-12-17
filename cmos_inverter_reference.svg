@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+<rect width="900" height="620" fill="white"/>
+<g stroke="#111" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- rails and devices -->
+<path d="M450 70 V155 M450 465 V530"/>
+<path d="M450 155 H500 M450 465 H500"/>
+<rect x="500" y="155" width="105" height="120" rx="8"/>
+<rect x="500" y="345" width="105" height="120" rx="8"/>
+<path d="M552 155 V125 M552 275 V305 M552 345 V315 M552 465 V495"/>
+<path d="M552 305 V315 M552 305 H680 V310"/>
+<path d="M552 315 V310"/>
+<path d="M605 215 H700 V310"/>
+<path d="M605 405 H700 V310"/>
+<path d="M300 310 H500"/>
+<path d="M300 310 V215 H500 M300 310 V405 H500"/>
+<path d="M450 70 H552"/>
+<path d="M450 530 H552"/>
+<!-- ground -->
+<path d="M525 530 H579 M533 542 H571 M542 554 H562"/>
+<!-- vdd arrow -->
+<path d="M552 70 V48 M540 60 L552 48 L564 60"/>
+<!-- gate lines and output -->
+<path d="M700 310 H790"/>
+</g>
+<g fill="#111" font-family="Arial, sans-serif">
+<text x="450" y="32" text-anchor="middle" font-size="25" font-weight="bold">VDD</text>
+<text x="260" y="300" text-anchor="end" font-size="25" font-weight="bold">VIN</text>
+<text x="805" y="318" font-size="25" font-weight="bold">VOUT</text>
+<text x="552" y="220" text-anchor="middle" font-size="23" font-weight="bold">PMOS</text>
+<text x="552" y="410" text-anchor="middle" font-size="23" font-weight="bold">NMOS</text>
+<text x="552" y="590" text-anchor="middle" font-size="22">GND</text>
+<text x="450" y="610" text-anchor="middle" font-size="15" fill="#555">Conceptual connectivity reference — verify device pins and body ties against SKY130 PDK</text>
+</g>
+</svg>

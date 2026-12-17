@@ -1,0 +1,24 @@
+* SKY130 CMOS inverter transient testbench template
+* Update the model path and device model names for your installed PDK.
+.lib /home/shwari_aur/.ciel/ciel/sky130/versions/90e033ba34bd5ee3091c8ea0d61c04c5f038fd74/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+
+.param VDD=1.8
+.param WN=1u
+.param WP=2u
+.param LCH=0.15u
+
+VDD_SRC vdd 0 {VDD}
+VIN_SRC vin 0 PULSE(0 {VDD} 0 100p 100p 5n 10n)
+
+* Check model names and pin order against your installed PDK.
+XP vout vin vdd vdd sky130_fd_pr__pfet_01v8 W={WP} L={LCH}
+XN vout vin 0   0   sky130_fd_pr__nfet_01v8 W={WN} L={LCH}
+
+CLOAD vout 0 5f
+
+.control
+tran 20p 40n
+plot v(vin) v(vout)
+.endc
+
+.end
